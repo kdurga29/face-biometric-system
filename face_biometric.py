@@ -11,7 +11,7 @@ if not os.path.exists(DATASET_DIR):
 
 face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
 
-def register_face():
+def register_face(username):
     name = name_entry.get()
     if not name:
         messagebox.showerror("Error", "Please enter your name first!")

@@ -26,3 +26,5 @@ A simple face recognition based biometric authentication system built using pyth
 - Press 's' to save face
 - Click "Authenticate Face" to recognize
 - Press 'q' to quit camera
+  
+Testing Nerva X automated analysis
