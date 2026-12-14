@@ -14,7 +14,7 @@ face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_fronta
 def register_face():
     name = name_entry.get()
     if not name:
-        messagebox.showerror("error", "enter name first!")
+        messagebox.showerror("Error", "Please enter your name first!")
         return
     cap = cv2.VideoCapture(0)
     messagebox.showinfo("Info", "Press 's' to capture face")
